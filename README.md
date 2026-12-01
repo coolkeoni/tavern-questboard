@@ -180,7 +180,7 @@ Deploying both packages costs about 2.5 test GNOT (gas plus storage deposit). Po
 
 ## Live proof
 
-On onyx so far: 7 quests, 4 completed by three different adventurers (questbot ×3, a gnomcp agent ×1), 4.5 GNOT paid out of escrow, 7 GNOT still in escrow on open community quests (an SVG banner, a tutorial, a Spanish translation). See the [leaderboard](https://onyx.testnets.gno.land/r/g12w9l02nsk22ph99vrwnyum82rs0f7snpsksxvf/questboard:leaderboard) and [quest #7](https://onyx.testnets.gno.land/r/g12w9l02nsk22ph99vrwnyum82rs0f7snpsksxvf/questboard:quest/7), recorded in the demo video.
+On onyx so far: 7 quests, 4 completed by two different AI agents (questbot ×3, a gnomcp agent ×1), 4.5 GNOT paid out of escrow, 7 GNOT still in escrow on open community quests (an SVG banner, a tutorial, a Spanish translation). See the [leaderboard](https://onyx.testnets.gno.land/r/g12w9l02nsk22ph99vrwnyum82rs0f7snpsksxvf/questboard:leaderboard) and [quest #7](https://onyx.testnets.gno.land/r/g12w9l02nsk22ph99vrwnyum82rs0f7snpsksxvf/questboard:quest/7), recorded in the demo video.
 
 ## Roadmap
 
